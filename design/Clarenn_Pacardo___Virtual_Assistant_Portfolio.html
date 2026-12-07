@@ -1,0 +1,752 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Clarenn Pacardo | Customer Support &amp; Client Experience Virtual Assistant</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-tint": "#4e6077",
+            "surface-dim": "#dcdad4",
+            "tertiary-container": "#453111",
+            "tertiary-fixed-dim": "#e2c296",
+            "on-primary-fixed": "#091d30",
+            "on-surface-variant": "#44474c",
+            "on-tertiary-container": "#b69970",
+            "on-surface": "#1b1c18",
+            "error-container": "#ffdad6",
+            "secondary-fixed": "#a2f1ea",
+            "secondary-container": "#a2f1ea",
+            "surface-container-high": "#eae8e2",
+            "on-secondary": "#ffffff",
+            "on-primary-container": "#8d9fb8",
+            "surface-container-lowest": "#ffffff",
+            "surface": "#fbf9f3",
+            "outline-variant": "#c4c6cd",
+            "on-tertiary-fixed-variant": "#594321",
+            "background": "#fbf9f3",
+            "on-secondary-fixed": "#00201e",
+            "surface-container-low": "#f5f3ed",
+            "primary-container": "#24364b",
+            "primary-fixed": "#d1e4ff",
+            "inverse-primary": "#b5c8e2",
+            "primary": "#0d2135",
+            "outline": "#74777d",
+            "surface-container": "#f0eee8",
+            "inverse-on-surface": "#f3f1eb",
+            "on-primary": "#ffffff",
+            "on-background": "#1b1c18",
+            "on-tertiary": "#ffffff",
+            "on-primary-fixed-variant": "#36485e",
+            "primary-fixed-dim": "#b5c8e2",
+            "on-error-container": "#93000a",
+            "surface-container-highest": "#e4e2dd",
+            "on-error": "#ffffff",
+            "inverse-surface": "#30312d",
+            "secondary-fixed-dim": "#86d4ce",
+            "tertiary-fixed": "#ffddb0",
+            "surface-variant": "#e4e2dd",
+            "on-secondary-fixed-variant": "#00504c",
+            "error": "#ba1a1a",
+            "secondary": "#096a65",
+            "on-secondary-container": "#16706b",
+            "on-tertiary-fixed": "#291800",
+            "tertiary": "#2d1c01",
+            "surface-bright": "#fbf9f3"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-xl": "2.5rem",
+            "space-md": "1rem",
+            "margin": "1.5rem",
+            "space-xs": "0.25rem",
+            "gutter": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-md": ["Inter"],
+            "body-md": ["Inter"],
+            "display-lg-mobile": ["Inter"],
+            "display-lg": ["Inter"],
+            "headline-lg": ["Inter"],
+            "body-lg": ["Inter"],
+            "headline-sm": ["Inter"],
+            "title-md": ["Inter"],
+            "title-lg": ["Inter"],
+            "headline-lg-mobile": ["Inter"],
+            "label-lg": ["Inter"],
+            "label-sm": ["Inter"]
+          },
+          "fontSize": {
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-md": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<script>
+    (function() {
+      const savedTheme = localStorage.getItem('theme-preference') || 'light';
+      const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (savedTheme === 'dark' || (savedTheme === 'system' && systemDark)) {
+        document.documentElement.classList.add('dark');
+      } else {
+        document.documentElement.classList.remove('dark');
+      }
+    })();
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface dark:bg-primary-container dark:text-surface font-body-md text-body-md transition-colors duration-300 antialiased selection:bg-secondary-container selection:text-on-secondary-fixed">
+<!-- 1. Sticky Header & Navigation -->
+<header class="sticky top-0 w-full z-50 bg-surface dark:bg-primary-container border-b border-outline-variant dark:border-outline transition-colors duration-300">
+<div class="max-w-[1120px] mx-auto px-6 md:px-10 flex items-center justify-between py-4">
+<!-- Brand Mark -->
+<a class="font-title-lg text-primary dark:text-surface font-bold tracking-tight focus:outline-none focus-visible:ring-2 focus-visible:ring-secondary rounded text-[22px]" href="#home"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9KUX_gW8sGtXLtH5pEzNvyqrA_-tH3ODUuVgUOjGmlbjsqdvplTNawL9vKys46Ak9qFoDXrlmFnUvZY8q0ul-XTZRmEWxNGwyp8WM6myoNV6VAp1ne13Bu1yyBNbefgr6YyI-0eSfnM_S0Zx_L5t2OdFEY0P5NGxekmthoErgnifOr5HxJW3mc-ktxiOZ5yFZNt1a9dHxi_hQD4CN8ODW5P9VBzLomvgjMmDiuXDGc36IXm4hCi_4" alt="Clarenn Pacardo — Customer Support &amp; Client Experience Virtual Assistant" class="w-auto object-contain h-[108px]"></a>
+<!-- Desktop Navigation -->
+<nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-6">
+<a class="nav-link text-label-lg font-label-lg text-secondary dark:text-secondary-fixed font-semibold hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#home">Home</a>
+<a class="nav-link text-label-lg font-label-lg text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#about">About</a>
+<a class="nav-link text-label-lg font-label-lg text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#services">Services</a>
+<a class="nav-link text-label-lg font-label-lg text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#process">Process</a>
+<a class="nav-link text-label-lg font-label-lg text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#tools">Tools</a>
+<a class="nav-link text-label-lg font-label-lg text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#contact">Contact</a>
+</nav>
+<!-- Trailing Actions -->
+<div class="flex items-center gap-3">
+<!-- Theme Toggle Button -->
+<button aria-label="Theme: Light mode. Click to switch to Dark mode." class="w-10 h-10 rounded-full flex items-center justify-center bg-surface-container-low dark:bg-primary border border-outline-variant dark:border-outline text-primary dark:text-surface hover:border-secondary dark:hover:border-secondary-fixed transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-secondary active:scale-95" id="theme-toggle" type="button">
+<span class="material-symbols-outlined text-[20px]" id="theme-icon">light_mode</span>
+</button>
+<!-- Primary CTA -->
+<a class="hidden sm:inline-flex items-center justify-center bg-secondary text-on-secondary font-label-lg text-label-lg px-5 py-2.5 rounded-lg hover:bg-on-secondary-container transition-all duration-200 active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-secondary" href="#contact">
+          Let's Connect
+        </a>
+<!-- Mobile Menu Button -->
+<button aria-expanded="false" aria-label="Open navigation menu" class="md:hidden w-10 h-10 rounded-lg flex items-center justify-center border border-outline-variant dark:border-outline text-primary dark:text-surface hover:border-secondary transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-secondary" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined text-[24px]" id="mobile-menu-icon">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Navigation Drawer -->
+<div class="hidden md:hidden border-t border-outline-variant dark:border-outline bg-surface dark:bg-primary-container px-6 py-4 space-y-3" id="mobile-menu">
+<a class="mobile-nav-link block py-2 text-label-lg font-label-lg text-secondary dark:text-secondary-fixed font-semibold text-[22px]" href="#home">Home</a>
+<a class="mobile-nav-link block py-2 text-label-lg font-label-lg text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed" href="#about">About</a>
+<a class="mobile-nav-link block py-2 text-label-lg font-label-lg text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed" href="#services">Services</a>
+<a class="mobile-nav-link block py-2 text-label-lg font-label-lg text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed" href="#process">Process</a>
+<a class="mobile-nav-link block py-2 text-label-lg font-label-lg text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed" href="#tools">Tools</a>
+<a class="mobile-nav-link block py-2 text-label-lg font-label-lg text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed" href="#contact">Contact</a>
+<div class="pt-2">
+<a class="mobile-nav-link w-full inline-flex items-center justify-center bg-secondary text-on-secondary font-label-lg text-label-lg px-5 py-2.5 rounded-lg hover:bg-on-secondary-container transition-all duration-200" href="#contact">
+          Let's Connect
+        </a>
+</div>
+</div>
+</header>
+<main>
+<!-- 2. Hero Section (#home) -->
+<section class="py-16 md:py-24" id="home">
+<div class="max-w-[1120px] mx-auto px-6 md:px-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Left Column -->
+<div class="lg:col-span-7 space-y-6">
+<p class="font-label-sm text-label-sm uppercase tracking-widest text-secondary dark:text-secondary-fixed">
+            VIRTUAL ASSISTANT | CUSTOMER SUPPORT &amp; CLIENT EXPERIENCE
+          </p>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary dark:text-surface">
+            Thoughtful Support. Better Customer Experiences.
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant dark:text-on-primary-container max-w-2xl">
+            I provide customer support, client communication, and customer experience assistance to help businesses create smoother and more positive customer interactions.
+          </p>
+<div class="flex flex-col sm:flex-row gap-4 pt-2">
+<a class="inline-flex items-center justify-center bg-secondary text-on-secondary font-label-lg text-label-lg px-6 py-3 rounded-lg hover:bg-on-secondary-container transition-all duration-200 active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-secondary" href="#contact">
+              Let's Work Together
+            </a>
+<a class="inline-flex items-center justify-center bg-transparent border border-primary dark:border-surface text-primary dark:text-surface font-label-lg text-label-lg px-6 py-3 rounded-lg hover:border-secondary hover:text-secondary dark:hover:border-secondary-fixed dark:hover:text-secondary-fixed transition-all duration-200 active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-secondary" href="#services">
+              Explore My Services
+            </a>
+</div>
+</div>
+<!-- Right Column: Refined SVG / Geometric Visual Composition -->
+<div class="lg:col-span-5 flex justify-center">
+<div class="relative w-full max-w-[420px] aspect-square rounded-xl bg-surface-container-lowest dark:bg-primary border border-outline-variant dark:border-outline p-8 flex items-center justify-center overflow-hidden">
+<!-- Subtle Geometric Curves -->
+<svg aria-hidden="true" class="w-full h-full" fill="none" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+<circle class="text-outline-variant dark:text-outline opacity-40" cx="200" cy="200" r="150" stroke="currentColor" stroke-dasharray="6 6" stroke-width="1"></circle>
+<circle class="text-secondary dark:text-secondary-fixed opacity-30" cx="200" cy="200" r="105" stroke="currentColor" stroke-width="1.5"></circle>
+<path class="text-secondary dark:text-secondary-fixed opacity-40" d="M40 280 C 120 220, 280 340, 360 220" fill="none" stroke="currentColor" stroke-width="2"></path>
+<path class="text-primary dark:text-on-primary-container opacity-25" d="M60 120 C 140 180, 260 60, 340 140" fill="none" stroke="currentColor" stroke-width="1.5"></path>
+<!-- Abstract Headset Centerpiece -->
+<rect class="fill-surface-container-low dark:fill-primary-container stroke-outline-variant dark:stroke-outline" height="130" rx="24" stroke-width="1.5" width="130" x="135" y="135"></rect>
+<path class="text-primary dark:text-surface" d="M168 205V192C168 174.327 182.327 160 200 160C217.673 160 232 174.327 232 192V205" stroke="currentColor" stroke-linecap="round" stroke-width="4"></path>
+<rect class="fill-secondary dark:fill-secondary-fixed" height="28" rx="6" width="16" x="160" y="198"></rect>
+<rect class="fill-secondary dark:fill-secondary-fixed" height="28" rx="6" width="16" x="224" y="198"></rect>
+<path class="text-primary dark:text-surface" d="M232 226C232 234 222 240 208 240H200" stroke="currentColor" stroke-linecap="round" stroke-width="3"></path>
+<!-- Floating Message Bubbles -->
+<rect class="fill-surface-container-lowest dark:fill-primary stroke-secondary dark:stroke-secondary-fixed" height="44" rx="12" stroke-width="1.5" width="76" x="255" y="82"></rect>
+<line class="text-secondary dark:text-secondary-fixed" stroke="currentColor" stroke-linecap="round" stroke-width="2.5" x1="271" x2="315" y1="98" y2="98"></line>
+<line class="text-outline-variant dark:text-on-primary-container" stroke="currentColor" stroke-linecap="round" stroke-width="2.5" x1="271" x2="301" y1="110" y2="110"></line>
+<rect class="fill-surface-container-lowest dark:fill-primary stroke-primary dark:stroke-on-primary-container" height="44" rx="12" stroke-width="1.5" width="84" x="68" y="274"></rect>
+<line class="text-primary dark:text-surface" stroke="currentColor" stroke-linecap="round" stroke-width="2.5" x1="84" x2="136" y1="290" y2="290"></line>
+<line class="text-secondary dark:text-secondary-fixed" stroke="currentColor" stroke-linecap="round" stroke-width="2.5" x1="84" x2="118" y1="302" y2="302"></line>
+</svg>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. About Section (#about) -->
+<section class="py-16 md:py-24 bg-surface-container-low dark:bg-primary transition-colors duration-300" id="about">
+<div class="max-w-[1120px] mx-auto px-6 md:px-10 space-y-12">
+<div class="max-w-3xl space-y-4">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary dark:text-surface">
+            Thoughtful Support Starts with Understanding.
+          </h2>
+<p class="font-body-lg text-body-lg text-secondary dark:text-secondary-fixed font-medium">
+            Hello, I'm Clarenn Pacardo, a Virtual Assistant specializing in Customer Support and Client Experience.
+          </p>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container">
+            My focus is on thoughtful customer assistance, clear client communication, and positive customer interactions. I value making customers feel heard and ensuring communication remains professional, approachable, and organized.
+          </p>
+</div>
+<!-- Three Compact Value Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-surface-container-lowest dark:bg-primary-container border border-outline-variant dark:border-outline rounded-xl p-6 space-y-3">
+<div class="w-10 h-10 rounded-lg bg-secondary-container/40 dark:bg-secondary/20 flex items-center justify-center text-secondary dark:text-secondary-fixed">
+<span class="material-symbols-outlined text-[22px]">hearing</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary dark:text-surface">Attentive Support</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container">
+              Thoughtful assistance that considers customer concerns and needs.
+            </p>
+</div>
+<div class="bg-surface-container-lowest dark:bg-primary-container border border-outline-variant dark:border-outline rounded-xl p-6 space-y-3">
+<div class="w-10 h-10 rounded-lg bg-secondary-container/40 dark:bg-secondary/20 flex items-center justify-center text-secondary dark:text-secondary-fixed">
+<span class="material-symbols-outlined text-[22px]">forum</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary dark:text-surface">Clear Communication</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container">
+              Professional and approachable communication throughout customer interactions.
+            </p>
+</div>
+<div class="bg-surface-container-lowest dark:bg-primary-container border border-outline-variant dark:border-outline rounded-xl p-6 space-y-3">
+<div class="w-10 h-10 rounded-lg bg-secondary-container/40 dark:bg-secondary/20 flex items-center justify-center text-secondary dark:text-secondary-fixed">
+<span class="material-symbols-outlined text-[22px]">favorite</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary dark:text-surface">Customer Experience</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container">
+              A customer-focused approach that values every interaction.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Services Section (#services) -->
+<section class="py-16 md:py-24" id="services">
+<div class="max-w-[1120px] mx-auto px-6 md:px-10 space-y-12">
+<div class="max-w-2xl">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary dark:text-surface">
+            How I Can Support Your Business
+          </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest dark:bg-primary border border-outline-variant dark:border-outline rounded-xl p-8 flex flex-col justify-between space-y-6 hover:border-secondary dark:hover:border-secondary-fixed hover:shadow-sm transition-all duration-200">
+<div class="space-y-4">
+<div class="w-12 h-12 rounded-lg bg-secondary-container/40 dark:bg-secondary/20 flex items-center justify-center text-secondary dark:text-secondary-fixed">
+<span class="material-symbols-outlined text-[26px]">support_agent</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary dark:text-surface">Customer Support Assistance</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container">
+                Support customer interactions through attentive assistance and thoughtful responses.
+              </p>
+</div>
+<div>
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-secondary dark:text-secondary-fixed hover:underline" href="#contact">
+                Discuss This Service
+                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest dark:bg-primary border border-outline-variant dark:border-outline rounded-xl p-8 flex flex-col justify-between space-y-6 hover:border-secondary dark:hover:border-secondary-fixed hover:shadow-sm transition-all duration-200">
+<div class="space-y-4">
+<div class="w-12 h-12 rounded-lg bg-secondary-container/40 dark:bg-secondary/20 flex items-center justify-center text-secondary dark:text-secondary-fixed">
+<span class="material-symbols-outlined text-[26px]">mail</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary dark:text-surface">Client Communication Support</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container">
+                Help maintain clear, professional, and approachable communication with clients.
+              </p>
+</div>
+<div>
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-secondary dark:text-secondary-fixed hover:underline" href="#contact">
+                Discuss This Service
+                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest dark:bg-primary border border-outline-variant dark:border-outline rounded-xl p-8 flex flex-col justify-between space-y-6 hover:border-secondary dark:hover:border-secondary-fixed hover:shadow-sm transition-all duration-200">
+<div class="space-y-4">
+<div class="w-12 h-12 rounded-lg bg-secondary-container/40 dark:bg-secondary/20 flex items-center justify-center text-secondary dark:text-secondary-fixed">
+<span class="material-symbols-outlined text-[26px]">task_alt</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary dark:text-surface">Customer Experience Support</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container">
+                Support positive customer interactions by keeping customer needs and communication in focus.
+              </p>
+</div>
+<div>
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-secondary dark:text-secondary-fixed hover:underline" href="#contact">
+                Discuss This Service
+                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Timeline & Work Process (#process) -->
+<section class="py-16 md:py-24 bg-surface-container-low dark:bg-primary transition-colors duration-300" id="process">
+<div class="max-w-[1120px] mx-auto px-6 md:px-10 space-y-12">
+<div class="max-w-2xl">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary dark:text-surface">
+            A Thoughtful Approach to Every Interaction
+          </h2>
+</div>
+<!-- 4-Step Process Timeline -->
+<div class="relative grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- Desktop Connector Line -->
+<div aria-hidden="true" class="hidden md:block absolute top-10 left-12 right-12 h-px bg-outline-variant dark:bg-outline z-0"></div>
+<!-- Step 1 -->
+<div class="relative z-10 bg-surface-container-lowest dark:bg-primary-container border border-outline-variant dark:border-outline rounded-xl p-6 space-y-3">
+<div class="w-10 h-10 rounded-full bg-secondary text-on-secondary font-label-lg text-label-lg flex items-center justify-center">1</div>
+<h3 class="font-headline-sm text-headline-sm text-primary dark:text-surface">Understand</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container">
+              Listen to customer concerns and identify what assistance is needed.
+            </p>
+</div>
+<!-- Step 2 -->
+<div class="relative z-10 bg-surface-container-lowest dark:bg-primary-container border border-outline-variant dark:border-outline rounded-xl p-6 space-y-3">
+<div class="w-10 h-10 rounded-full bg-secondary text-on-secondary font-label-lg text-label-lg flex items-center justify-center">2</div>
+<h3 class="font-headline-sm text-headline-sm text-primary dark:text-surface">Communicate</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container">
+              Provide clear, professional, and approachable communication.
+            </p>
+</div>
+<!-- Step 3 -->
+<div class="relative z-10 bg-surface-container-lowest dark:bg-primary-container border border-outline-variant dark:border-outline rounded-xl p-6 space-y-3">
+<div class="w-10 h-10 rounded-full bg-secondary text-on-secondary font-label-lg text-label-lg flex items-center justify-center">3</div>
+<h3 class="font-headline-sm text-headline-sm text-primary dark:text-surface">Assist</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container">
+              Support customer requests with attention and care.
+            </p>
+</div>
+<!-- Step 4 -->
+<div class="relative z-10 bg-surface-container-lowest dark:bg-primary-container border border-outline-variant dark:border-outline rounded-xl p-6 space-y-3">
+<div class="w-10 h-10 rounded-full bg-secondary text-on-secondary font-label-lg text-label-lg flex items-center justify-center">4</div>
+<h3 class="font-headline-sm text-headline-sm text-primary dark:text-surface">Follow Through</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container">
+              Help ensure customer concerns and requests receive appropriate attention.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Toolchain Section (#tools) -->
+<section class="py-16 md:py-24" id="tools">
+<div class="max-w-[1120px] mx-auto px-6 md:px-10 space-y-12">
+<div class="max-w-2xl">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary dark:text-surface">
+            Tools and Workflow
+          </h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Category 1 -->
+<div class="bg-surface-container-lowest dark:bg-primary border border-outline-variant dark:border-outline rounded-xl p-6 space-y-4">
+<div class="flex items-center gap-2.5 text-secondary dark:text-secondary-fixed">
+<span class="material-symbols-outlined text-[22px]">chat_bubble_outline</span>
+<h3 class="font-title-md text-title-md text-primary dark:text-surface">Communication</h3>
+</div>
+<div class="rounded-lg border border-dashed border-outline-variant dark:border-outline bg-surface-container-low dark:bg-primary-container p-4 text-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-primary-container">[Add confirmed tools]</span>
+</div>
+</div>
+<!-- Category 2 -->
+<div class="bg-surface-container-lowest dark:bg-primary border border-outline-variant dark:border-outline rounded-xl p-6 space-y-4">
+<div class="flex items-center gap-2.5 text-secondary dark:text-secondary-fixed">
+<span class="material-symbols-outlined text-[22px]">headset_mic</span>
+<h3 class="font-title-md text-title-md text-primary dark:text-surface">Customer Support</h3>
+</div>
+<div class="rounded-lg border border-dashed border-outline-variant dark:border-outline bg-surface-container-low dark:bg-primary-container p-4 text-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-primary-container">[Add confirmed tools]</span>
+</div>
+</div>
+<!-- Category 3 -->
+<div class="bg-surface-container-lowest dark:bg-primary border border-outline-variant dark:border-outline rounded-xl p-6 space-y-4">
+<div class="flex items-center gap-2.5 text-secondary dark:text-secondary-fixed">
+<span class="material-symbols-outlined text-[22px]">checklist</span>
+<h3 class="font-title-md text-title-md text-primary dark:text-surface">Task and Workflow Organization</h3>
+</div>
+<div class="rounded-lg border border-dashed border-outline-variant dark:border-outline bg-surface-container-low dark:bg-primary-container p-4 text-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-primary-container">[Add confirmed tools]</span>
+</div>
+</div>
+<!-- Category 4 -->
+<div class="bg-surface-container-lowest dark:bg-primary border border-outline-variant dark:border-outline rounded-xl p-6 space-y-4">
+<div class="flex items-center gap-2.5 text-secondary dark:text-secondary-fixed">
+<span class="material-symbols-outlined text-[22px]">description</span>
+<h3 class="font-title-md text-title-md text-primary dark:text-surface">Documentation</h3>
+</div>
+<div class="rounded-lg border border-dashed border-outline-variant dark:border-outline bg-surface-container-low dark:bg-primary-container p-4 text-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-primary-container">[Add confirmed tools]</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. Interactive Client-Fit Quiz (#quiz) -->
+<section class="py-16 md:py-24 bg-surface-container-low dark:bg-primary transition-colors duration-300" id="quiz">
+<div class="max-w-[1120px] mx-auto px-6 md:px-10">
+<div class="max-w-3xl mx-auto bg-surface-container-lowest dark:bg-primary-container border border-outline-variant dark:border-outline rounded-xl p-6 md:p-10 space-y-8">
+<div class="space-y-2">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary dark:text-surface">
+              Let's Understand Your Support Needs
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container">
+              Answer a few quick questions to explore which type of support may suit your business needs.
+            </p>
+</div>
+<!-- Quiz Form -->
+<form class="space-y-6" id="client-fit-quiz">
+<!-- Q1 -->
+<fieldset class="space-y-3">
+<legend class="font-title-md text-title-md text-primary dark:text-surface">1. What type of support are you looking for?</legend>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<label class="flex items-center gap-3 p-3.5 rounded-lg border border-outline-variant dark:border-outline cursor-pointer hover:border-secondary dark:hover:border-secondary-fixed transition-colors">
+<input class="w-5 h-5 text-secondary focus:ring-secondary border-outline-variant" name="q1" required="" type="radio" value="Customer Support Assistance">
+<span class="font-body-md text-body-md text-on-surface dark:text-surface">Customer Support Assistance</span>
+</label>
+<label class="flex items-center gap-3 p-3.5 rounded-lg border border-outline-variant dark:border-outline cursor-pointer hover:border-secondary dark:hover:border-secondary-fixed transition-colors">
+<input class="w-5 h-5 text-secondary focus:ring-secondary border-outline-variant" name="q1" type="radio" value="Client Communication Support">
+<span class="font-body-md text-body-md text-on-surface dark:text-surface">Client Communication Support</span>
+</label>
+<label class="flex items-center gap-3 p-3.5 rounded-lg border border-outline-variant dark:border-outline cursor-pointer hover:border-secondary dark:hover:border-secondary-fixed transition-colors">
+<input class="w-5 h-5 text-secondary focus:ring-secondary border-outline-variant" name="q1" type="radio" value="Customer Experience Support">
+<span class="font-body-md text-body-md text-on-surface dark:text-surface">Customer Experience Support</span>
+</label>
+<label class="flex items-center gap-3 p-3.5 rounded-lg border border-outline-variant dark:border-outline cursor-pointer hover:border-secondary dark:hover:border-secondary-fixed transition-colors">
+<input class="w-5 h-5 text-secondary focus:ring-secondary border-outline-variant" name="q1" type="radio" value="A combination of services">
+<span class="font-body-md text-body-md text-on-surface dark:text-surface">A combination of services</span>
+</label>
+</div>
+</fieldset>
+<!-- Q2 -->
+<fieldset class="space-y-3">
+<legend class="font-title-md text-title-md text-primary dark:text-surface">2. What is your main priority?</legend>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<label class="flex items-center gap-3 p-3.5 rounded-lg border border-outline-variant dark:border-outline cursor-pointer hover:border-secondary dark:hover:border-secondary-fixed transition-colors">
+<input class="w-5 h-5 text-secondary focus:ring-secondary border-outline-variant" name="q2" required="" type="radio" value="Attentive customer assistance">
+<span class="font-body-md text-body-md text-on-surface dark:text-surface">Attentive customer assistance</span>
+</label>
+<label class="flex items-center gap-3 p-3.5 rounded-lg border border-outline-variant dark:border-outline cursor-pointer hover:border-secondary dark:hover:border-secondary-fixed transition-colors">
+<input class="w-5 h-5 text-secondary focus:ring-secondary border-outline-variant" name="q2" type="radio" value="Clear client communication">
+<span class="font-body-md text-body-md text-on-surface dark:text-surface">Clear client communication</span>
+</label>
+<label class="flex items-center gap-3 p-3.5 rounded-lg border border-outline-variant dark:border-outline cursor-pointer hover:border-secondary dark:hover:border-secondary-fixed transition-colors">
+<input class="w-5 h-5 text-secondary focus:ring-secondary border-outline-variant" name="q2" type="radio" value="Better customer interactions">
+<span class="font-body-md text-body-md text-on-surface dark:text-surface">Better customer interactions</span>
+</label>
+<label class="flex items-center gap-3 p-3.5 rounded-lg border border-outline-variant dark:border-outline cursor-pointer hover:border-secondary dark:hover:border-secondary-fixed transition-colors">
+<input class="w-5 h-5 text-secondary focus:ring-secondary border-outline-variant" name="q2" type="radio" value="More organized support workflows">
+<span class="font-body-md text-body-md text-on-surface dark:text-surface">More organized support workflows</span>
+</label>
+</div>
+</fieldset>
+<!-- Q3 -->
+<fieldset class="space-y-3">
+<legend class="font-title-md text-title-md text-primary dark:text-surface">3. What best describes your business?</legend>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<label class="flex items-center gap-3 p-3.5 rounded-lg border border-outline-variant dark:border-outline cursor-pointer hover:border-secondary dark:hover:border-secondary-fixed transition-colors">
+<input class="w-5 h-5 text-secondary focus:ring-secondary border-outline-variant" name="q3" required="" type="radio" value="Small Business">
+<span class="font-body-md text-body-md text-on-surface dark:text-surface">Small Business</span>
+</label>
+<label class="flex items-center gap-3 p-3.5 rounded-lg border border-outline-variant dark:border-outline cursor-pointer hover:border-secondary dark:hover:border-secondary-fixed transition-colors">
+<input class="w-5 h-5 text-secondary focus:ring-secondary border-outline-variant" name="q3" type="radio" value="Online Business">
+<span class="font-body-md text-body-md text-on-surface dark:text-surface">Online Business</span>
+</label>
+<label class="flex items-center gap-3 p-3.5 rounded-lg border border-outline-variant dark:border-outline cursor-pointer hover:border-secondary dark:hover:border-secondary-fixed transition-colors">
+<input class="w-5 h-5 text-secondary focus:ring-secondary border-outline-variant" name="q3" type="radio" value="Service-Based Business">
+<span class="font-body-md text-body-md text-on-surface dark:text-surface">Service-Based Business</span>
+</label>
+<label class="flex items-center gap-3 p-3.5 rounded-lg border border-outline-variant dark:border-outline cursor-pointer hover:border-secondary dark:hover:border-secondary-fixed transition-colors">
+<input class="w-5 h-5 text-secondary focus:ring-secondary border-outline-variant" name="q3" type="radio" value="Other">
+<span class="font-body-md text-body-md text-on-surface dark:text-surface">Other</span>
+</label>
+</div>
+</fieldset>
+<div class="pt-2">
+<button class="inline-flex items-center justify-center bg-secondary text-on-secondary font-label-lg text-label-lg px-6 py-3 rounded-lg hover:bg-on-secondary-container transition-all duration-200 active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-secondary" type="submit">
+                View Support Summary
+              </button>
+</div>
+</form>
+<!-- Quiz Result Summary (Hidden initially) -->
+<div class="hidden space-y-6 pt-2" id="quiz-result">
+<div class="p-6 rounded-xl bg-surface-container-low dark:bg-primary border border-secondary dark:border-secondary-fixed space-y-4">
+<h3 class="font-headline-sm text-headline-sm text-primary dark:text-surface">Your Support Needs Summary</h3>
+<dl class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-left">
+<div class="p-3 rounded-lg bg-surface-container-lowest dark:bg-primary-container border border-outline-variant dark:border-outline">
+<dt class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-primary-container">Support Category</dt>
+<dd class="font-title-md text-title-md text-primary dark:text-surface mt-1" id="summary-q1"></dd>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-lowest dark:bg-primary-container border border-outline-variant dark:border-outline">
+<dt class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-primary-container">Main Priority</dt>
+<dd class="font-title-md text-title-md text-primary dark:text-surface mt-1" id="summary-q2"></dd>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-lowest dark:bg-primary-container border border-outline-variant dark:border-outline">
+<dt class="font-label-sm text-label-sm text-on-surface-variant dark:text-on-primary-container">Business Type</dt>
+<dd class="font-title-md text-title-md text-primary dark:text-surface mt-1" id="summary-q3"></dd>
+</div>
+</dl>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container" id="summary-recommendation"></p>
+</div>
+<div class="flex flex-wrap gap-4">
+<button class="inline-flex items-center justify-center bg-transparent border border-primary dark:border-surface text-primary dark:text-surface font-label-lg text-label-lg px-6 py-3 rounded-lg hover:border-secondary hover:text-secondary dark:hover:border-secondary-fixed dark:hover:text-secondary-fixed transition-all duration-200 active:scale-95" id="quiz-reset" type="button">
+                Start Again
+              </button>
+<a class="inline-flex items-center justify-center bg-secondary text-on-secondary font-label-lg text-label-lg px-6 py-3 rounded-lg hover:bg-on-secondary-container transition-all duration-200 active:scale-95" href="#contact">
+                Contact Me
+              </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. Contact Panel (#contact) -->
+<section class="py-16 md:py-24" id="contact">
+<div class="max-w-[1120px] mx-auto px-6 md:px-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Left Column -->
+<div class="lg:col-span-5 space-y-6">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary dark:text-surface">
+            Let's Create Better Customer Experiences.
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-primary-container">
+            Have questions about my Virtual Assistant services? I'd be happy to connect and learn more about the support you need.
+          </p>
+<div class="p-5 rounded-xl bg-surface-container-low dark:bg-primary border border-outline-variant dark:border-outline inline-flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary dark:text-secondary-fixed text-[22px]">mail</span>
+<a class="font-title-md text-title-md text-primary dark:text-surface hover:text-secondary dark:hover:text-secondary-fixed transition-colors" href="mailto:clarennpacardo.va@gmail.com">
+              clarennpacardo.va@gmail.com
+            </a>
+</div>
+</div>
+<!-- Right Column: Contact Form -->
+<div class="lg:col-span-7 bg-surface-container-lowest dark:bg-primary border border-outline-variant dark:border-outline rounded-xl p-6 md:p-8">
+<form class="space-y-5" id="contact-form" novalidate="">
+<div>
+<label class="block font-label-lg text-label-lg text-primary dark:text-surface mb-2" for="contact-name">Name</label>
+<input class="w-full rounded-lg border border-outline-variant dark:border-outline bg-surface dark:bg-primary-container text-on-surface dark:text-surface px-4 py-3 font-body-md text-body-md focus:border-secondary focus:ring-2 focus:ring-secondary/20 focus:outline-none" id="contact-name" name="name" placeholder="Your name" required="" type="text">
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-primary dark:text-surface mb-2" for="contact-email">Email</label>
+<input class="w-full rounded-lg border border-outline-variant dark:border-outline bg-surface dark:bg-primary-container text-on-surface dark:text-surface px-4 py-3 font-body-md text-body-md focus:border-secondary focus:ring-2 focus:ring-secondary/20 focus:outline-none" id="contact-email" name="email" placeholder="you@example.com" required="" type="email">
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-primary dark:text-surface mb-2" for="contact-message">Message</label>
+<textarea class="w-full rounded-lg border border-outline-variant dark:border-outline bg-surface dark:bg-primary-container text-on-surface dark:text-surface px-4 py-3 font-body-md text-body-md focus:border-secondary focus:ring-2 focus:ring-secondary/20 focus:outline-none" id="contact-message" name="message" placeholder="Tell me about the support you are looking for..." required="" rows="4"></textarea>
+</div>
+<div class="hidden p-3 rounded-lg bg-error-container text-on-error-container font-label-lg text-label-lg" id="contact-error">
+              Please fill in all fields with a valid email address.
+            </div>
+<div class="hidden p-4 rounded-lg bg-secondary-container/40 dark:bg-secondary/20 border border-secondary dark:border-secondary-fixed text-primary dark:text-surface font-body-md text-body-md" id="contact-success">
+              Thank you for your interest! This is a portfolio demo form. No information has been sent or stored. Please contact me directly at <a class="font-semibold underline text-secondary dark:text-secondary-fixed" href="mailto:clarennpacardo.va@gmail.com">clarennpacardo.va@gmail.com</a>.
+            </div>
+<button class="inline-flex items-center justify-center bg-secondary text-on-secondary font-label-lg text-label-lg px-6 py-3 rounded-lg hover:bg-on-secondary-container transition-all duration-200 active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-secondary" type="submit">
+              Send Inquiry
+            </button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- 9. Minimal Footer -->
+<footer class="w-full bg-primary dark:bg-primary-container text-on-primary dark:text-inverse-primary border-t border-outline-variant dark:border-outline">
+<div class="max-w-[1120px] mx-auto px-6 md:px-10 py-10 space-y-8">
+<div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+<div class="space-y-1.5">
+<div class="text-title-lg font-title-lg text-on-primary dark:text-surface font-bold">Clarenn Pacardo</div>
+<p class="font-body-md text-body-md text-on-primary-container">Customer Support &amp; Client Experience Virtual Assistant</p>
+<p class="font-label-sm text-label-sm text-secondary-fixed">Thoughtful Support. Better Customer Experiences.</p>
+</div>
+<nav aria-label="Footer Navigation" class="flex flex-wrap gap-x-6 gap-y-2">
+<a class="font-label-sm text-label-sm text-on-primary-container hover:text-secondary-fixed transition-colors duration-200" href="#home">Home</a>
+<a class="font-label-sm text-label-sm text-on-primary-container hover:text-secondary-fixed transition-colors duration-200" href="#about">About</a>
+<a class="font-label-sm text-label-sm text-on-primary-container hover:text-secondary-fixed transition-colors duration-200" href="#services">Services</a>
+<a class="font-label-sm text-label-sm text-on-primary-container hover:text-secondary-fixed transition-colors duration-200" href="#process">Process</a>
+<a class="font-label-sm text-label-sm text-on-primary-container hover:text-secondary-fixed transition-colors duration-200" href="#tools">Tools</a>
+<a class="font-label-sm text-label-sm text-on-primary-container hover:text-secondary-fixed transition-colors duration-200" href="#contact">Contact</a>
+</nav>
+</div>
+<div class="pt-6 border-t border-outline/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+<a class="font-label-sm text-label-sm text-on-primary-container hover:text-secondary-fixed transition-colors" href="mailto:clarennpacardo.va@gmail.com">
+          clarennpacardo.va@gmail.com
+        </a>
+<p class="font-label-sm text-label-sm text-on-primary-container">
+          © <span id="current-year">2026</span> Clarenn Pacardo. All rights reserved.
+        </p>
+</div>
+</div>
+</footer>
+<script>
+    // Dynamic Copyright Year
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // 3-Mode Theme Toggle (Light -> Dark -> System)
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+    const modes = ['light', 'dark', 'system'];
+
+    function applyTheme(mode) {
+      const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const isDark = mode === 'dark' || (mode === 'system' && systemDark);
+      document.documentElement.classList.toggle('dark', isDark);
+
+      if (mode === 'light') {
+        themeIcon.textContent = 'light_mode';
+        themeToggleBtn.setAttribute('aria-label', 'Theme: Light mode. Click to switch to Dark mode.');
+      } else if (mode === 'dark') {
+        themeIcon.textContent = 'dark_mode';
+        themeToggleBtn.setAttribute('aria-label', 'Theme: Dark mode. Click to switch to System mode.');
+      } else {
+        themeIcon.textContent = 'desktop_windows';
+        themeToggleBtn.setAttribute('aria-label', 'Theme: System mode. Click to switch to Light mode.');
+      }
+    }
+
+    let currentMode = localStorage.getItem('theme-preference') || 'light';
+    applyTheme(currentMode);
+
+    themeToggleBtn.addEventListener('click', () => {
+      const nextIndex = (modes.indexOf(currentMode) + 1) % modes.length;
+      currentMode = modes[nextIndex];
+      localStorage.setItem('theme-preference', currentMode);
+      applyTheme(currentMode);
+    });
+
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
+      if (currentMode === 'system') applyTheme('system');
+    });
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileMenuIcon = document.getElementById('mobile-menu-icon');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+      mobileMenuBtn.setAttribute('aria-expanded', String(!isExpanded));
+      mobileMenu.classList.toggle('hidden');
+      mobileMenuIcon.textContent = isExpanded ? 'menu' : 'close';
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        mobileMenuIcon.textContent = 'menu';
+      });
+    });
+
+    // Interactive Client-Fit Quiz
+    const quizForm = document.getElementById('client-fit-quiz');
+    const quizResult = document.getElementById('quiz-result');
+    const quizReset = document.getElementById('quiz-reset');
+
+    quizForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const formData = new FormData(quizForm);
+      const q1 = formData.get('q1');
+      const q2 = formData.get('q2');
+      const q3 = formData.get('q3');
+
+      document.getElementById('summary-q1').textContent = q1;
+      document.getElementById('summary-q2').textContent = q2;
+      document.getElementById('summary-q3').textContent = q3;
+
+      const recommendation = `For your ${q3.toLowerCase()} focused on ${q2.toLowerCase()}, ${q1.toLowerCase()} can help create more organized, responsive, and positive customer interactions.`;
+      document.getElementById('summary-recommendation').textContent = recommendation;
+
+      quizForm.classList.add('hidden');
+      quizResult.classList.remove('hidden');
+    });
+
+    quizReset.addEventListener('click', () => {
+      quizForm.reset();
+      quizResult.classList.add('hidden');
+      quizForm.classList.remove('hidden');
+    });
+
+    // Contact Form Client-Side Validation
+    const contactForm = document.getElementById('contact-form');
+    const contactError = document.getElementById('contact-error');
+    const contactSuccess = document.getElementById('contact-success');
+
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('contact-name').value.trim();
+      const email = document.getElementById('contact-email').value.trim();
+      const message = document.getElementById('contact-message').value.trim();
+      const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+      if (!name || !emailValid || !message) {
+        contactError.classList.remove('hidden');
+        contactSuccess.classList.add('hidden');
+        return;
+      }
+
+      contactError.classList.add('hidden');
+      contactSuccess.classList.remove('hidden');
+      contactForm.reset();
+    });
+  </script>
+
+
+
+
+
+
+
+
+
+
+</body></html>
